@@ -1,29 +1,22 @@
-# front-todo
+Application Task Manager
 
-This template should help get you started developing with Vue 3 in Vite.
+Application full-stack de gestion de tâches construite avec Vue.js (frontend) et Laravel (backend), utilisant Pinia pour la gestion d’état, Axios pour les appels API et Pusher pour les notifications en temps réel.
 
-## Recommended IDE Setup
+Configuration Frontend
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Installation
 
-## Customize configuration
+Cloner le dépôt :
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+git clone https://github.com/Lembaad-imad/task-manager-app.git
+cd task-manager-app
 
-## Project Setup
 
-```sh
+Configuration Frontend
+cd front
+
+Se déplacer dans le dossier frontend et installer les dépendances :
+
+cd front
 npm install
-```
-
-### Compile and Hot-Reload for Development
-
-```sh
 npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
